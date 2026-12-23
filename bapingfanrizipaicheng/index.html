@@ -1,0 +1,856 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>红袖视频vlog_红袖视频vlog官网_红袖视频vlog生活方式影像</title>
+<meta name="description" content="红袖视频vlog是专注生活记录与影像创作的品牌官网，提供红袖视频vlog栏目、创作指南、拍摄器材与影像社群资讯，让每一天都被好好记录。">
+<meta name="keywords" content="红袖视频vlog,红袖视频vlog官网,红袖视频vlog生活方式影像">
+<meta name="theme-color" content="#b23a5b">
+<link rel="canonical" href="https://www.hongxiuvlog.example/">
+<meta property="og:title" content="红袖视频vlog_红袖视频vlog官网_红袖视频vlog生活方式影像">
+<meta property="og:description" content="红袖视频vlog是专注生活记录与影像创作的品牌官网，提供红袖视频vlog栏目、创作指南、拍摄器材与影像社群资讯。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "红袖视频vlog",
+  "url": "https://www.hongxiuvlog.example/",
+  "description": "红袖视频vlog是专注生活记录与影像创作的品牌官网。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "红袖视频vlog",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.hongxiuvlog.example/logo.png"
+    }
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#b23a5b;
+  --brand-deep:#7d2240;
+  --brand-soft:#f7e4ea;
+  --accent:#e08a4f;
+  --ink:#23252b;
+  --ink-2:#4a4e59;
+  --line:#e6e2e4;
+  --bg:#fbfaf9;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(35,37,43,.08);
+  --shadow-hover:0 18px 44px rgba(178,58,91,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:min(1200px,92vw);margin:0 auto}
+.btn{
+  display:inline-block;border:0;cursor:pointer;font:inherit;
+  padding:.72em 1.5em;border-radius:999px;background:var(--brand);color:#fff;
+  transition:transform .2s ease,background .2s ease,box-shadow .2s ease;
+  box-shadow:0 8px 20px rgba(178,58,91,.25);
+}
+.btn:hover{background:var(--brand-deep);transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:var(--brand);border:2px solid var(--brand);box-shadow:none}
+.btn-ghost:hover{background:var(--brand-soft);color:var(--brand-deep)}
+.btn-sm{padding:.45em 1.05em;font-size:.9rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(251,250,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;letter-spacing:.02em}
+.logo-mark{
+  width:2.2rem;height:2.2rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700;
+}
+.logo span.brand{color:var(--brand-deep)}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);
+  width:2.7rem;height:2.7rem;border-radius:12px;cursor:pointer;align-items:center;justify-content:center;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);position:relative}
+.nav-toggle span::before,.nav-toggle span::after{content:"";position:absolute;left:0;width:20px;height:2px;background:var(--ink)}
+.nav-toggle span::before{top:-6px}
+.nav-toggle span::after{top:6px}
+.main-nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0;font-size:.95rem}
+.main-nav a{position:relative;padding:.25rem 0;color:var(--ink-2);transition:color .2s}
+.main-nav a::after{
+  content:"";position:absolute;left:0;bottom:-2px;height:2px;width:0;background:var(--brand);transition:width .25s ease;
+}
+.main-nav a:hover,.main-nav a:focus-visible,.main-nav a.active{color:var(--brand-deep)}
+.main-nav a:hover::after,.main-nav a.active::after{width:100%}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  padding:clamp(3rem,7vw,6rem) 0 clamp(2.5rem,5vw,4rem);
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(224,138,79,.22),transparent 62%),
+    radial-gradient(720px 400px at 5% 110%,rgba(178,58,91,.16),transparent 60%),
+    linear-gradient(180deg,#fff 0%,var(--bg) 100%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--brand-soft);color:var(--brand-deep);
+  padding:.35em 1em;border-radius:999px;font-size:.85rem;font-weight:600;margin-bottom:1rem;
+}
+.eyebrow i{width:.5rem;height:.5rem;border-radius:50%;background:var(--brand);display:inline-block;animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.6);opacity:.45}}
+h1{
+  font-size:clamp(2rem,4.6vw,3.35rem);line-height:1.24;margin:0 0 1rem;letter-spacing:-.01em;
+}
+h1 em{font-style:normal;color:var(--brand);}
+.hero p.lead{font-size:clamp(1rem,1.3vw,1.12rem);color:var(--ink-2);margin:0 0 1.6rem;max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.8rem}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem}
+.hero-stats div{font-size:.9rem;color:var(--ink-2)}
+.hero-stats strong{display:block;font-size:1.6rem;color:var(--brand-deep);line-height:1.2}
+.hero-media{position:relative;border-radius:24px;overflow:hidden;box-shadow:var(--shadow)}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;transition:transform .8s ease}
+.hero-media:hover img{transform:scale(1.05)}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(255,255,255,.92);
+  border-radius:14px;padding:.6rem 1rem;font-size:.85rem;box-shadow:var(--shadow);
+  display:flex;align-items:center;gap:.5rem;
+}
+.hero-badge b{color:var(--brand-deep)}
+
+/* sections */
+section{padding:clamp(2.6rem,5.5vw,4.6rem) 0}
+.section-head{max-width:52rem;margin-bottom:2rem}
+.section-head .kicker{color:var(--brand);font-weight:700;font-size:.88rem;letter-spacing:.14em;text-transform:uppercase}
+h2{font-size:clamp(1.5rem,2.8vw,2.15rem);margin:.35rem 0 .7rem;line-height:1.3}
+.section-head p{color:var(--ink-2);margin:0}
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  padding:.45em 1.1em;border-radius:999px;cursor:pointer;font:inherit;font-size:.9rem;
+  transition:all .2s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(178,58,91,.24)}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.5rem;
+  border:1px solid var(--line);background:var(--card);border-radius:999px;padding:.35rem .9rem;
+}
+.search-box input{border:0;outline:0;font:inherit;font-size:.9rem;background:transparent;width:12rem;color:var(--ink)}
+.search-box svg{flex:none;opacity:.55}
+
+/* cards */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#f0c9d6}
+.card-thumb{position:relative;overflow:hidden}
+.card-thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .6s ease}
+.card:hover .card-thumb img{transform:scale(1.07)}
+.tag{
+  position:absolute;top:.8rem;left:.8rem;background:rgba(35,37,43,.78);color:#fff;
+  font-size:.75rem;padding:.25em .8em;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{font-size:1.08rem;margin:0;line-height:1.45}
+.card-body p{margin:0;color:var(--ink-2);font-size:.93rem}
+.card-meta{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.82rem;color:#767b87;padding-top:.6rem;border-top:1px dashed var(--line)}
+.actions{display:flex;gap:.4rem}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.3rem;padding:.3em .7em;font:inherit;font-size:.8rem;color:var(--ink-2);
+  transition:all .2s ease;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-soft)}
+.icon-btn.liked{background:var(--brand);border-color:var(--brand);color:#fff}
+.icon-btn.saved{background:var(--accent);border-color:var(--accent);color:#fff}
+.empty-state{
+  grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2.5rem 1rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* about / timeline */
+.two-col{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.two-col img{border-radius:20px;box-shadow:var(--shadow)}
+.timeline{list-style:none;margin:1.6rem 0 0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:.5rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand),var(--accent))}
+.timeline li{position:relative;padding-left:2rem;margin-bottom:1.3rem}
+.timeline li::before{
+  content:"";position:absolute;left:0;top:.55rem;width:.9rem;height:.9rem;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.timeline b{display:block;color:var(--brand-deep)}
+.timeline span{color:var(--ink-2);font-size:.92rem}
+
+/* guide cards */
+.guide-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.3rem}
+.guide{
+  background:linear-gradient(180deg,#fff, #fdf7f9);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.5rem;transition:transform .25s ease,box-shadow .25s ease;
+}
+.guide:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+.guide .num{
+  width:2.6rem;height:2.6rem;border-radius:12px;background:var(--brand-soft);color:var(--brand-deep);
+  display:grid;place-items:center;font-weight:800;margin-bottom:.9rem;
+}
+.guide h3{margin:0 0 .5rem;font-size:1.1rem}
+.guide p{margin:0;color:var(--ink-2);font-size:.94rem}
+
+/* gear table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.93rem}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--brand-soft);color:var(--brand-deep);font-weight:700;white-space:nowrap}
+tbody tr:hover{background:#fdf6f8}
+tbody tr:last-child td{border-bottom:0}
+td b{color:var(--brand-deep)}
+
+/* news */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.4rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  transition:box-shadow .25s ease,transform .25s ease;
+}
+.news-item:hover{box-shadow:var(--shadow-hover);transform:translateY(-4px)}
+.news-item time{font-size:.82rem;color:var(--brand);font-weight:600}
+.news-item h3{margin:.5rem 0 .55rem;font-size:1.08rem}
+.news-item p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* faq */
+.faq-list{display:grid;gap:.8rem;max-width:56rem}
+.faq{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq button{
+  width:100%;text-align:left;background:transparent;border:0;font:inherit;font-weight:600;
+  padding:1rem 1.2rem;display:flex;justify-content:space-between;align-items:center;gap:1rem;cursor:pointer;color:var(--ink);
+}
+.faq button:hover{color:var(--brand-deep)}
+.faq .chev{transition:transform .25s ease;color:var(--brand);font-size:1.1rem}
+.faq.open .chev{transform:rotate(45deg)}
+.faq .panel{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;color:var(--ink-2);font-size:.94rem}
+.faq.open .panel{max-height:320px;padding-bottom:1.1rem}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 58%,var(--accent));
+  color:#fff;border-radius:26px;padding:clamp(1.8rem,4vw,3rem);
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.5rem;
+}
+.cta-band h2{margin:0 0 .5rem;color:#fff}
+.cta-band p{margin:0;opacity:.92;max-width:40em}
+.cta-band .btn{background:#fff;color:var(--brand-deep);box-shadow:0 10px 26px rgba(0,0,0,.18)}
+.cta-band .btn:hover{background:var(--brand-soft);transform:translateY(-2px)}
+
+/* footer */
+.site-footer{background:#23252b;color:#cfd2d8;padding:3rem 0 1.5rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:2rem}
+.site-footer h4{color:#fff;margin:0 0 .8rem;font-size:1rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem;font-size:.9rem}
+.site-footer a{color:#cfd2d8;transition:color .2s}
+.site-footer a:hover{color:#fff}
+.site-footer .brandline{font-weight:800;color:#fff;font-size:1.1rem;margin-bottom:.6rem;display:flex;align-items:center;gap:.5rem}
+.footer-bottom{
+  margin-top:2.2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.84rem;color:#9aa0aa;
+}
+
+/* floating */
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:3rem;height:3rem;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 10px 24px rgba(178,58,91,.4);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:all .25s ease;z-index:60;
+}
+#toTop.show{opacity:1;visibility:visible;transform:translateY(0)}
+#toast{
+  position:fixed;left:50%;bottom:5.2rem;transform:translate(-50%,14px);
+  background:rgba(35,37,43,.94);color:#fff;padding:.65rem 1.3rem;border-radius:999px;font-size:.88rem;
+  opacity:0;visibility:hidden;transition:all .25s ease;z-index:80;box-shadow:0 12px 30px rgba(0,0,0,.25);
+  max-width:88vw;text-align:center;
+}
+#toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-media{order:-1}
+  .two-col{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;box-shadow:var(--shadow);
+  }
+  .main-nav.open{max-height:26rem}
+  .main-nav ul{flex-direction:column;gap:0;padding:.5rem 4vw 1rem}
+  .main-nav li{border-bottom:1px solid var(--line)}
+  .main-nav a{display:block;padding:.85rem 0}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .hero-stats{gap:1.1rem}
+  .hero-stats strong{font-size:1.35rem}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.2rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo" aria-label="红袖视频vlog 首页">
+      <span class="logo-mark" aria-hidden="true">袖</span>
+      <span class="brand">红袖视频vlog</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <span aria-hidden="true"></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#brand">品牌故事</a></li>
+        <li><a href="#columns">影像栏目</a></li>
+        <li><a href="#guide">创作指南</a></li>
+        <li><a href="#gear">器材清单</a></li>
+        <li><a href="#news">影像动态</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><i aria-hidden="true"></i>红袖视频vlog · 生活方式影像记录</span>
+        <h1 id="heroTitle">把平凡日子拍成<em>红袖视频vlog</em>的温柔长卷</h1>
+        <p class="lead">红袖视频vlog 是一个以生活记录为核心的影像品牌。我们相信真正的影像不在远处，而在清晨的第一缕光、厨房里的锅气、通勤路上的转角。这里汇集红袖视频vlog官方栏目、创作指南与器材清单，陪你把零碎日常剪成可以反复回看的片段。</p>
+        <div class="hero-actions">
+          <a href="#columns" class="btn">浏览影像栏目</a>
+          <a href="#guide" class="btn btn-ghost">查看创作指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1600+</strong>期红袖视频vlog已上线</div>
+          <div><strong>12.8万</strong>位生活记录者加入</div>
+          <div><strong>36</strong>个城市影像站点</div>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="https://picsum.photos/seed/hongxiuvloghero/900/700" alt="创作者手持相机在窗边拍摄红袖视频vlog生活片段" loading="eager" width="900" height="700">
+        <figcaption class="hero-badge"><b>直播中</b> 红袖视频vlog 周末市集候场</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="alt-bg" id="brand" aria-labelledby="brandTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Brand Story</div>
+        <h2 id="brandTitle">红袖视频vlog 的由来：一支麦克风，一台旧相机</h2>
+        <p>品牌从一间十二平米的出租屋开始，记录者把厨房、书桌和阳台当作片场。红袖视频vlog 的每一期内容都坚持原声、真景、少修饰，让生活本身成为主角。</p>
+      </div>
+      <div class="two-col">
+        <div>
+          <p>最初的红袖视频vlog只是拍摄者随手建立的私人相册。她发现，比起精心布置的舞台，朋友更容易被一段真实的做饭过程打动。于是她把这套朴素的记录方法整理出来，被越来越多人跟着拍、跟着剪，红袖视频vlog逐渐成长为覆盖生活、美食、旅行、手作与通勤五个方向的影像栏目。</p>
+          <p>我们不要求每一位参与者都拥有专业设备，也不追求复杂的转场特效。红袖视频vlog更在意的是：镜头有没有诚实地对准生活。一段完整的环境音、一次没有排练的对话、一处被夕阳照亮的桌面，往往比三十秒特效更有重量。正因如此，红袖视频vlog在品牌年度影像展中选择用长镜头呈现作品，让观众有足够时间停留。</p>
+          <ul class="timeline">
+            <li><b>2019 · 起步</b><span>发布第一期红袖视频vlog，主题是出租屋的早餐桌。</span></li>
+            <li><b>2021 · 扩展</b><span>红袖视频vlog开放城市站点，邀请记录者共同拍摄本地生活。</span></li>
+            <li><b>2023 · 影像展</b><span>举办首届红袖视频vlog长镜头放映，收到四百余部投稿。</span></li>
+            <li><b>2026 · 社群</b><span>红袖视频vlog创作者社群上线，提供剪辑互评与设备共享。</span></li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://picsum.photos/seed/hongxiuvlogstory/800/980" alt="红袖视频vlog创作团队在窗边整理素材与麦克风" loading="lazy" width="800" height="980">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="columns" aria-labelledby="columnsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Vlog Columns</div>
+        <h2 id="columnsTitle">红袖视频vlog 影像栏目精选</h2>
+      </div>
+      <div class="filter-bar" role="group" aria-label="栏目筛选">
+        <button class="chip active" data-tag="all">全部</button>
+        <button class="chip" data-tag="生活">生活</button>
+        <button class="chip" data-tag="美食">美食</button>
+        <button class="chip" data-tag="旅行">旅行</button>
+        <button class="chip" data-tag="手作">手作</button>
+        <label class="search-box">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          <span class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索红袖视频vlog栏目</span>
+          <input type="search" id="searchInput" placeholder="搜索红袖视频vlog栏目…" aria-label="搜索红袖视频vlog栏目">
+        </label>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-tag="生活" data-title="出租屋的第一束光">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/hx01/720/450" alt="红袖视频vlog生活栏目：晨光洒进出租屋书桌的画面" loading="lazy" width="720" height="450">
+            <span class="tag">生活</span>
+          </div>
+          <div class="card-body">
+            <h3>出租屋的第一束光：十五分钟晨间记录</h3>
+            <p>用固定机位与自然环境声，拍下拉开窗帘、转动咖啡杯的连贯动作，红袖视频vlog教你用最少的素材完成一期完整片头。</p>
+            <div class="card-meta">
+              <span>2026·12·01</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-count="128" aria-label="点赞此栏目">♥ <span>128</span></button>
+                <button class="icon-btn save-btn" aria-label="收藏此栏目">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="美食" data-title="深夜厨房的锅气">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/hx02/720/450" alt="红袖视频vlog美食栏目：深夜厨房灶台与热气腾腾的锅" loading="lazy" width="720" height="450">
+            <span class="tag">美食</span>
+          </div>
+          <div class="card-body">
+            <h3>深夜厨房的锅气：一人食的影像节奏</h3>
+            <p>红袖视频vlog美食系列坚持收录切菜与环境音，用三次特写交代火候，把普通的番茄汤拍出温度。</p>
+            <div class="card-meta">
+              <span>2026·11·28</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-count="342" aria-label="点赞此栏目">♥ <span>342</span></button>
+                <button class="icon-btn save-btn" aria-label="收藏此栏目">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="旅行" data-title="城郊慢车">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/hx03/720/450" alt="红袖视频vlog旅行栏目：城郊慢车车窗外的风景" loading="lazy" width="720" height="450">
+            <span class="tag">旅行</span>
+          </div>
+          <div class="card-body">
+            <h3>城郊慢车：两个小时车程的旅行短片</h3>
+            <p>不下车也能完成的旅行记录。红袖视频vlog用车窗倒影与站台广播串起整条线路，让行程自然成片。</p>
+            <div class="card-meta">
+              <span>2026·11·22</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-count="207" aria-label="点赞此栏目">♥ <span>207</span></button>
+                <button class="icon-btn save-btn" aria-label="收藏此栏目">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="手作" data-title="旧物改造">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/hx04/720/450" alt="红袖视频vlog手作栏目：桌面上的旧物改造材料与工具" loading="lazy" width="720" height="450">
+            <span class="tag">手作</span>
+          </div>
+          <div class="card-body">
+            <h3>旧物改造：把木箱变成小边桌</h3>
+            <p>红袖视频vlog手作栏目强调过程完整，保留打磨、上色的等待时间，观众可以跟着画面同步完成一件小家具。</p>
+            <div class="card-meta">
+              <span>2026·11·18</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-count="156" aria-label="点赞此栏目">♥ <span>156</span></button>
+                <button class="icon-btn save-btn" aria-label="收藏此栏目">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="生活" data-title="通勤路上的声音">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/hx05/720/450" alt="红袖视频vlog生活栏目：晨间通勤路口的人流与天光" loading="lazy" width="720" height="450">
+            <span class="tag">生活</span>
+          </div>
+          <div class="card-body">
+            <h3>通勤路上的声音：一周环境音日记</h3>
+            <p>不拍脸也能讲故事。红袖视频vlog以脚步、闸机、电梯提示音作为线索，完成一支七天的声音短片。</p>
+            <div class="card-meta">
+              <span>2026·11·12</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-count="98" aria-label="点赞此栏目">♥ <span>98</span></button>
+                <button class="icon-btn save-btn" aria-label="收藏此栏目">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="美食" data-title="周末市集早餐">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/hx06/720/450" alt="红袖视频vlog美食栏目：周末市集摊位上的早餐与蒸汽" loading="lazy" width="720" height="450">
+            <span class="tag">美食</span>
+          </div>
+          <div class="card-body">
+            <h3>周末市集早餐：一条街吃六家</h3>
+            <p>红袖视频vlog美食团队用一镜到底走过摊位，保留摊主原声与市集噪音，还原最真实的早餐动线。</p>
+            <div class="card-meta">
+              <span>2026·11·08</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" data-count="275" aria-label="点赞此栏目">♥ <span>275</span></button>
+                <button class="icon-btn save-btn" aria-label="收藏此栏目">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-state" id="emptyState" hidden>没有找到匹配的红袖视频vlog栏目，换个关键词或切换分类试试。</p>
+    </div>
+  </section>
+
+  <section class="alt-bg" id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Creation Guide</div>
+        <h2 id="guideTitle">红袖视频vlog 创作指南：从开机到成片的四步</h2>
+        <p>新手最容易卡在“不知道拍什么”。红袖视频vlog把创作拆成四个可以立刻执行的动作，每一期内容都可以按这套流程完成。</p>
+      </div>
+      <div class="guide-grid">
+        <div class="guide">
+          <div class="num">01</div>
+          <h3>先选一件小事</h3>
+          <p>泡一杯茶、叠一件衬衫、走一段楼梯，都是合格的选题。红袖视频vlog建议把主题限定在一件能在二十分钟内完成的事情上，镜头数量控制在八个以内，避免贪多。</p>
+        </div>
+        <div class="guide">
+          <div class="num">02</div>
+          <h3>用自然光定调</h3>
+          <p>尽量把拍摄安排在靠窗的时段，侧光比顶光更耐看。红袖视频vlog的创作经验是：先试拍十秒看曝光，再决定是否补一盏柔光灯，别忘了关掉频闪的室内灯。</p>
+        </div>
+        <div class="guide">
+          <div class="num">03</div>
+          <h3>保留环境声</h3>
+          <p>水声、快门声、脚步声都是生活质感。红袖视频vlog强调在剪辑时先铺环境音，再放配乐，配乐音量控制在人声之下，让画面拥有可以呼吸的空间。</p>
+        </div>
+        <div class="guide">
+          <div class="num">04</div>
+          <h3>剪到刚刚好</h3>
+          <p>删掉等待与重复，每条镜头只保留一个信息点。红袖视频vlog建议成片时长控制在三到五分钟，结尾不必总结，留一个未完成的动作给观众回味。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gear" aria-labelledby="gearTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Gear List</div>
+        <h2 id="gearTitle">红袖视频vlog 器材清单与剪辑配置</h2>
+        <p>设备只是工具，适合当天的拍摄场景才重要。以下清单来自红袖视频vlog社群的长期实践，按使用频率与预算整理，便于快速对照选购。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">红袖视频vlog 推荐器材与剪辑配置对照表</caption>
+          <thead>
+            <tr>
+              <th scope="col">类别</th>
+              <th scope="col">推荐配置</th>
+              <th scope="col">适用场景</th>
+              <th scope="col">红袖视频vlog建议</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><b>拍摄主机</b></td>
+              <td>1英寸口袋相机 / APS-C 微单</td>
+              <td>室内生活、桌面特写</td>
+              <td>优先考虑自动对焦稳定与直出色彩，减少后期压力。</td>
+            </tr>
+            <tr>
+              <td><b>收音设备</b></td>
+              <td>机顶指向麦 + 领夹麦</td>
+              <td>厨房、市集、通勤街拍</td>
+              <td>环境嘈杂处必须双路录音，后期可择干净一轨。</td>
+            </tr>
+            <tr>
+              <td><b>支撑系统</b></td>
+              <td>桌面三脚架 + 八寸魔术臂</td>
+              <td>固定机位、俯拍</td>
+              <td>俯拍是红袖视频vlog美食栏目的核心视角，建议常备。</td>
+            </tr>
+            <tr>
+              <td><b>补光设备</b></td>
+              <td>可调色温 LED 面板</td>
+              <td>夜间、阴天室内</td>
+              <td>色温对准窗光，避免人物面部偏蓝或偏黄。</td>
+            </tr>
+            <tr>
+              <td><b>剪辑配置</b></td>
+              <td>16GB 内存以上笔记本</td>
+              <td>4K 时间线、环境音混音</td>
+              <td>提前建立红袖视频vlog素材命名规范，剪辑效率提升明显。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt-bg" id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Latest News</div>
+        <h2 id="newsTitle">红袖视频vlog 影像动态</h2>
+        <p>栏目更新、线下放映与社群活动的最新消息，持续保持与记录者同步。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-item">
+          <time datetime="2026-12-03">2026年12月3日</time>
+          <h3>红袖视频vlog冬季主题季开启</h3>
+          <p>本期主题为“窗边的冬天”，鼓励记录者拍摄室内光影变化与热饮制作过程。优秀作品将收录进红袖视频vlog年度长镜头合辑，并获得设备共享资格。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-26">2026年11月26日</time>
+          <h3>城市站点新增三处共享空间</h3>
+          <p>红袖视频vlog社群在城市站点增设拍摄角与静音剪辑位，配备基础三脚架与监听耳机，会员可提前预约使用，降低新手拍摄门槛。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-15">2026年11月15日</time>
+          <h3>声景工作坊顺利收官</h3>
+          <p>为期两天的红袖视频vlog声景工作坊围绕环境录音与混音展开，参与者完成了一周通勤声音日记的现场剪辑，作品已上线品牌影像库。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-04">2026年11月4日</time>
+          <h3>红袖视频vlog创作手册更新第三版</h3>
+          <p>新版手册补充了夜间厨房布光与俯拍机位说明，并加入素材命名模板，帮助记录者从第一支片子就建立自己的影像档案。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-21">2026年10月21日</time>
+          <h3>秋季影像互评会回顾</h3>
+          <p>红袖视频vlog社群以“三分钟说清一个动作”为评审标准，共评出十二支影像作品，全部进入品牌推荐片单。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-09">2026年10月9日</time>
+          <h3>器材共享计划延长至年底</h3>
+          <p>红袖视频vlog共享计划覆盖麦克风、补光与三脚架三类设备，申请流程简化，只需提交拍摄计划即可预约借用。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">FAQ</div>
+        <h2 id="faqTitle">关于红袖视频vlog 的常见问答</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq open">
+          <button type="button" aria-expanded="true">拍摄红袖视频vlog需要专业设备吗？<span class="chev" aria-hidden="true">+</span></button>
+          <div class="panel">不需要。红袖视频vlog更看重内容真实度，手机加一支领夹麦就能完成大部分生活记录。若想提升质感，优先升级收音，其次再考虑镜头。</div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">一期红袖视频vlog合理的时长是多少？<span class="chev" aria-hidden="true">+</span></button>
+          <div class="panel">生活与手作栏目建议三到五分钟，美食与旅行栏目可以放宽到六分钟。红袖视频vlog的判断标准是：是否每一秒都在提供新信息。</div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">如何参与红袖视频vlog社群与共享计划？<span class="chev" aria-hidden="true">+</span></button>
+          <div class="panel">在品牌官网提交一份拍摄计划即可申请。审核通过后，记录者可以预约城市站点的拍摄角与器材共享位，并获得社群互评资格。</div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">红袖视频vlog的配乐可以自行选择吗？<span class="chev" aria-hidden="true">+</span></button>
+          <div class="panel">可以。社群提供一份可商用的免版权配乐清单，也欢迎使用原创声音。需要特别注意的是，配乐音量不要盖过环境声，这是红袖视频vlog一直强调的听感原则。</div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">作品入选年度合辑后有什么用？<span class="chev" aria-hidden="true">+</span></button>
+          <div class="panel">入选作品将进入红袖视频vlog影像库，在年度长镜头放映中展示，作者可获得创作手册签名版与下一年度共享计划优先预约资格。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">今天就开始你的第一支红袖视频vlog</h2>
+          <p>准备好一部手机、一支麦克风和一扇有光的窗，红袖视频vlog愿意陪你走完从开机到成片的每一步。</p>
+        </div>
+        <a href="#columns" class="btn">进入红袖视频vlog栏目</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="brandline"><span class="logo-mark" aria-hidden="true">袖</span>红袖视频vlog</div>
+        <p style="margin:0;font-size:.9rem;line-height:1.8">红袖视频vlog是专注生活记录与影像创作的品牌官网，提供栏目浏览、创作指南、器材清单与社群资讯，让每一段平凡日子被认真保存。</p>
+      </div>
+      <div>
+        <h4>品牌栏目</h4>
+        <ul>
+          <li><a href="#brand">品牌故事</a></li>
+          <li><a href="#columns">影像栏目</a></li>
+          <li><a href="#guide">创作指南</a></li>
+          <li><a href="#gear">器材清单</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>影像社群</h4>
+        <ul>
+          <li><a href="#news">影像动态</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#columns">城市站点</a></li>
+          <li><a href="#guide">新手课程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>合作邮箱：hello@hongxiuvlog.example</li>
+          <li>投稿入口：官网首页</li>
+          <li>服务时间：周一至周日 9:00–20:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 红袖视频vlog 保留所有权利。</span>
+      <span>红袖视频vlog · 生活方式影像记录品牌</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+
+  function showToast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2000);
+  }
+
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){mainNav.classList.remove('open');navToggle.setAttribute('aria-expanded','false');}
+  });
+
+  // active nav by scroll
+  var navLinks=Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+120;
+    var idx=0;
+    sections.forEach(function(sec,i){if(sec&&sec.offsetTop<=pos)idx=i;});
+    navLinks.forEach(function(a,i){a.classList.toggle('active',i===idx);});
+    document.getElementById('toTop').classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+
+  document.getElementById('toTop').addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  // filter + search
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput=document.getElementById('searchInput');
+  var emptyState=document.getElementById('emptyState');
+  var activeTag='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tag=card.getAttribute('data-tag');
+      var title=(card.getAttribute('data-title')||'')+' '+card.textContent.toLowerCase();
+      var okTag=(activeTag==='all'||tag===activeTag);
+      var okQ=(!q||title.toLowerCase().indexOf(q)>-1);
+      var show=okTag&&okQ;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyState.hidden=visible!==0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeTag=chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  // like & save
+  document.querySelectorAll('#cardGrid').forEach(function(grid){
+    grid.addEventListener('click',function(e){
+      var likeBtn=e.target.closest('.like-btn');
+      if(likeBtn){
+        var span=likeBtn.querySelector('span');
+        var n=parseInt(likeBtn.getAttribute('data-count'),10);
+        var liked=likeBtn.classList.toggle('liked');
+        n=liked?n+1:n-1;
+        likeBtn.setAttribute('data-count',n);
+        span.textContent=n;
+        showToast(liked?'已为这期红袖视频vlog点赞':'已取消点赞');
+        return;
+      }
+      var saveBtn=e.target.closest('.save-btn');
+      if(saveBtn){
+        var saved=saveBtn.classList.toggle('saved');
+        saveBtn.textContent=saved?'★ 已收藏':'☆ 收藏';
+        showToast(saved?'已收藏到红袖视频vlog片单':'已取消收藏');
+      }
+    });
+  });
+
+  // faq
+  document.querySelectorAll('.faq button').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var faq=btn.parentElement;
+      var open=faq.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+})();
+</script>
+</body>
+</html>
