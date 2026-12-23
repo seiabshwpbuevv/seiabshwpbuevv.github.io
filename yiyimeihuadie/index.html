@@ -1,0 +1,935 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>花蝶_花蝶品牌官网_花蝶轻奢配饰</title>
+<meta name="description" content="花蝶是专注东方花蝶意象的轻奢配饰品牌，提供花蝶项链、花蝶耳饰、花蝶手链与花蝶礼盒，以手作工艺呈现花蝶之美，支持全国配送与专属定制。">
+<meta name="keywords" content="花蝶,花蝶品牌,花蝶配饰,花蝶项链,花蝶耳饰">
+<meta property="og:title" content="花蝶_花蝶品牌官网_花蝶轻奢配饰">
+<meta property="og:description" content="花蝶轻奢配饰，东方花蝶意象手作工艺，项链、耳饰、手链与礼盒系列。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --main:#1f6f6b;
+  --main-dark:#134a47;
+  --main-light:#8fcfca;
+  --accent:#e08a52;
+  --accent-soft:#f7d9c2;
+  --ink:#1d2b2a;
+  --ink-soft:#4a5d5b;
+  --line:#d9e6e4;
+  --bg:#f4f9f8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(19,74,71,.10);
+  --t:.28s ease;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:78px}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* ===== Header ===== */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,249,248,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:74px}
+.logo{display:flex;align-items:center;gap:.55rem;font-size:1.5rem;font-weight:800;letter-spacing:.06em;color:var(--main-dark)}
+.logo-mark{
+  width:36px;height:36px;border-radius:50%;
+  background:radial-gradient(circle at 32% 30%,var(--main-light),var(--main) 62%,var(--main-dark));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:700;
+  box-shadow:0 4px 14px rgba(31,111,107,.35);
+}
+nav.main ul{display:flex;gap:1.55rem;align-items:center}
+nav.main a{
+  font-size:.95rem;color:var(--ink-soft);padding:.35rem 0;position:relative;transition:color var(--t);
+}
+nav.main a::after{
+  content:"";position:absolute;left:0;bottom:-2px;height:2px;width:0;background:var(--accent);
+  transition:width var(--t);border-radius:2px;
+}
+nav.main a:hover,nav.main a:focus-visible{color:var(--main-dark)}
+nav.main a:hover::after,nav.main a:focus-visible::after{width:100%}
+.nav-actions{display:flex;align-items:center;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.62rem 1.35rem;border-radius:999px;font-size:.92rem;font-weight:600;
+  transition:transform var(--t),box-shadow var(--t),background var(--t),color var(--t);
+  border:1px solid transparent;white-space:nowrap;
+}
+.btn-primary{background:var(--main);color:#fff;box-shadow:0 6px 18px rgba(31,111,107,.28)}
+.btn-primary:hover{background:var(--main-dark);transform:translateY(-2px);box-shadow:0 10px 24px rgba(19,74,71,.32)}
+.btn-ghost{border-color:var(--main);color:var(--main-dark);background:#fff}
+.btn-ghost:hover{background:var(--main-light);color:var(--main-dark);transform:translateY(-2px)}
+.btn-accent{background:var(--accent);color:#fff}
+.btn-accent:hover{background:#c97636;transform:translateY(-2px)}
+.burger{display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:#fff;align-items:center;justify-content:center;flex-direction:column;gap:5px}
+.burger span{display:block;width:20px;height:2px;background:var(--main-dark);border-radius:2px;transition:var(--t)}
+.burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#e8f5f4 0%,#f4f9f8 42%,#fbf3ec 100%);
+  padding:clamp(3rem,7vw,5.6rem) 0 clamp(2.5rem,6vw,4.5rem);
+}
+.hero::before{
+  content:"";position:absolute;right:-12vw;top:-14vw;width:46vw;height:46vw;border-radius:50%;
+  background:radial-gradient(circle at 35% 35%,rgba(143,207,202,.55),rgba(143,207,202,0) 68%);
+}
+.hero::after{
+  content:"";position:absolute;left:-10vw;bottom:-16vw;width:38vw;height:38vw;border-radius:50%;
+  background:radial-gradient(circle at 60% 40%,rgba(224,138,82,.22),rgba(224,138,82,0) 70%);
+}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,5vw,4rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;letter-spacing:.18em;
+  color:var(--main-dark);background:#fff;border:1px solid var(--line);
+  padding:.35rem .9rem;border-radius:999px;margin-bottom:1.1rem;
+}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--accent);display:inline-block}
+h1{
+  font-size:clamp(2.1rem,5.2vw,3.45rem);line-height:1.24;font-weight:800;letter-spacing:.01em;
+  color:var(--main-dark);margin-bottom:1.05rem;
+}
+h1 em{font-style:normal;color:var(--accent);position:relative}
+h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:.08em;height:.28em;
+  background:rgba(247,217,194,.85);border-radius:4px;z-index:-1;
+}
+.lead{font-size:clamp(1rem,1.35vw,1.1rem);color:var(--ink-soft);max-width:34em;margin-bottom:1.7rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.85rem;margin-bottom:2rem}
+.hero-stats{display:flex;flex-wrap:wrap;gap:clamp(1.2rem,3vw,2.6rem)}
+.stat b{display:block;font-size:1.6rem;color:var(--main-dark);font-weight:800;line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-soft)}
+.hero-visual{position:relative}
+.hero-visual img{
+  width:100%;border-radius:26px;box-shadow:var(--shadow);aspect-ratio:4/5;object-fit:cover;
+  border:6px solid #fff;
+}
+.hero-tag{
+  position:absolute;bottom:-1rem;left:-.8rem;background:#fff;border-radius:16px;
+  padding:.85rem 1.1rem;box-shadow:var(--shadow);display:flex;align-items:center;gap:.7rem;
+  border:1px solid var(--line);
+}
+.hero-tag b{font-size:.95rem;color:var(--main-dark)}
+.hero-tag small{display:block;font-size:.78rem;color:var(--ink-soft)}
+.hero-tag .dot{width:34px;height:34px;border-radius:50%;background:var(--accent-soft);display:grid;place-items:center;color:var(--accent);font-weight:800;font-size:.9rem}
+
+/* ===== Section basics ===== */
+section{padding:clamp(3rem,6vw,5rem) 0}
+.sec-head{max-width:46rem;margin-bottom:clamp(1.8rem,4vw,2.8rem)}
+.sec-head .kicker{
+  font-size:.82rem;letter-spacing:.2em;color:var(--accent);font-weight:700;margin-bottom:.7rem;display:block;
+}
+h2{font-size:clamp(1.55rem,3.2vw,2.2rem);line-height:1.35;color:var(--main-dark);font-weight:800;margin-bottom:.75rem}
+h3{font-size:1.15rem;color:var(--main-dark);font-weight:700;margin-bottom:.55rem}
+.sec-head p{color:var(--ink-soft);font-size:1rem}
+
+/* ===== Value cards ===== */
+.value-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.value-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem 1.4rem;
+  transition:transform var(--t),box-shadow var(--t),border-color var(--t);
+}
+.value-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--main-light)}
+.value-ico{
+  width:46px;height:46px;border-radius:14px;display:grid;place-items:center;margin-bottom:1rem;
+  background:linear-gradient(135deg,var(--main-light),#d6efed);color:var(--main-dark);font-size:1.2rem;
+}
+.value-card p{font-size:.92rem;color:var(--ink-soft)}
+
+/* ===== Products ===== */
+.products{background:#fff}
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  padding:.45rem 1.1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.88rem;color:var(--ink-soft);transition:var(--t);
+}
+.chip:hover{border-color:var(--main);color:var(--main-dark)}
+.chip.active{background:var(--main);border-color:var(--main);color:#fff;font-weight:600}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.5rem;background:#f4f9f8;border:1px solid var(--line);border-radius:999px;padding:.35rem .5rem .35rem 1rem}
+.search-box input{border:none;background:transparent;outline:none;font-size:.9rem;width:min(200px,42vw);color:var(--ink)}
+.search-box button{background:var(--main);color:#fff;border-radius:999px;padding:.42rem 1rem;font-size:.85rem;font-weight:600;transition:var(--t)}
+.search-box button:hover{background:var(--main-dark)}
+.p-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.p-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform var(--t),box-shadow var(--t);
+}
+.p-card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.p-media{position:relative;overflow:hidden;aspect-ratio:4/3;background:#e8f5f4}
+.p-media img{width:100%;height:100%;object-fit:cover;transition:transform .55s ease}
+.p-card:hover .p-media img{transform:scale(1.06)}
+.p-badge{
+  position:absolute;top:.75rem;left:.75rem;background:rgba(255,255,255,.94);color:var(--main-dark);
+  font-size:.76rem;font-weight:700;padding:.22rem .7rem;border-radius:999px;border:1px solid var(--line);
+}
+.p-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.p-body p{font-size:.9rem;color:var(--ink-soft);margin-bottom:.9rem}
+.p-meta{display:flex;align-items:center;justify-content:space-between;margin-top:auto;gap:.6rem}
+.price{font-weight:800;color:var(--accent);font-size:1.05rem}
+.p-actions{display:flex;gap:.5rem}
+.icon-btn{
+  width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:#fff;display:grid;place-items:center;
+  font-size:.85rem;color:var(--ink-soft);transition:var(--t);
+}
+.icon-btn:hover{border-color:var(--main);color:var(--main-dark);transform:translateY(-2px)}
+.icon-btn.liked{background:#fde8dd;border-color:var(--accent-soft);color:var(--accent)}
+.icon-btn.saved{background:var(--main);border-color:var(--main);color:#fff}
+.empty-hint{display:none;text-align:center;padding:2.5rem 1rem;color:var(--ink-soft);font-size:.95rem}
+.empty-hint.show{display:block}
+
+/* ===== Story / split ===== */
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4rem);align-items:center}
+.story-media{position:relative}
+.story-media img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.story-media .frame{
+  position:absolute;inset:auto -1rem -1rem auto;width:44%;border:5px solid #fff;border-radius:18px;overflow:hidden;
+  box-shadow:var(--shadow);
+}
+.story-media .frame img{aspect-ratio:1/1;border-radius:0}
+.story-text p{color:var(--ink-soft);margin-bottom:1rem;font-size:.98rem}
+.story-list{margin-top:1.4rem;display:grid;gap:.7rem}
+.story-list li{display:flex;gap:.7rem;font-size:.94rem;color:var(--ink-soft)}
+.story-list b{color:var(--main-dark)}
+.story-list i{
+  flex:none;width:22px;height:22px;border-radius:50%;background:var(--accent-soft);color:var(--accent);
+  display:grid;place-items:center;font-size:.72rem;font-style:normal;margin-top:.28rem;font-weight:700;
+}
+
+/* ===== Craft steps ===== */
+.craft{background:linear-gradient(180deg,#fff 0%,#f4f9f8 100%)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:s}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem 1.3rem;position:relative;
+  transition:transform var(--t),box-shadow var(--t);
+}
+.step:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:s;content:"0" counter(s);
+  position:absolute;top:-.6rem;right:1.1rem;font-size:2.1rem;font-weight:800;color:rgba(31,111,107,.13);
+}
+.step p{font-size:.9rem;color:var(--ink-soft)}
+
+/* ===== Journal ===== */
+.journal-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:1.5rem}
+.j-main{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;
+  transition:box-shadow var(--t);
+}
+.j-main:hover{box-shadow:var(--shadow)}
+.j-main img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.j-main .j-body{padding:1.5rem 1.6rem}
+.j-meta{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.08em;margin-bottom:.6rem}
+.j-main p{color:var(--ink-soft);font-size:.95rem;margin-bottom:1.1rem}
+.j-side{display:grid;gap:1.1rem}
+.j-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.25rem;
+  display:flex;gap:1rem;align-items:center;transition:transform var(--t),box-shadow var(--t);
+}
+.j-item:hover{transform:translateX(5px);box-shadow:var(--shadow)}
+.j-item img{width:82px;height:82px;border-radius:12px;object-fit:cover;flex:none}
+.j-item h3{font-size:1rem;margin-bottom:.3rem}
+.j-item small{color:var(--ink-soft);font-size:.82rem}
+
+/* ===== FAQ ===== */
+.faq-list{display:grid;gap:.85rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;padding:1.1rem 1.3rem;font-weight:700;color:var(--main-dark);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-size:1rem;transition:background var(--t);
+}
+.faq-q:hover{background:#f4f9f8}
+.faq-q span{flex:none;width:24px;height:24px;border-radius:50%;background:var(--main-light);color:#fff;display:grid;place-items:center;font-size:.85rem;transition:transform var(--t)}
+.faq-item.open .faq-q span{transform:rotate(45deg);background:var(--accent)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-a p{padding:0 1.3rem 1.2rem;color:var(--ink-soft);font-size:.94rem}
+
+/* ===== CTA band ===== */
+.cta-band{
+  background:linear-gradient(120deg,var(--main-dark),var(--main) 58%,#2f8b84);
+  border-radius:26px;color:#fff;padding:clamp(2rem,5vw,3.4rem);position:relative;overflow:hidden;
+}
+.cta-band::after{
+  content:"";position:absolute;right:-4rem;top:-5rem;width:22rem;height:22rem;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.22),rgba(255,255,255,0) 70%);
+}
+.cta-inner{position:relative;display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center}
+.cta-band h2{color:#fff;margin-bottom:.8rem}
+.cta-band p{color:rgba(255,255,255,.86);font-size:.98rem;max-width:36em}
+.cta-form{display:flex;gap:.6rem;margin-top:1.5rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1;min-width:180px;border-radius:999px;border:none;padding:.85rem 1.2rem;font-size:.95rem;outline:none;color:var(--ink);
+}
+.cta-form input:focus{box-shadow:0 0 0 3px rgba(247,217,194,.65)}
+.cta-side{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:1.4rem}
+.cta-side li{display:flex;justify-content:space-between;font-size:.9rem;padding:.55rem 0;border-bottom:1px dashed rgba(255,255,255,.22);color:rgba(255,255,255,.9)}
+.cta-side li:last-child{border-bottom:none}
+.cta-side b{color:#fff}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:var(--main-dark);color:#fff;padding:.75rem 1.3rem;border-radius:999px;font-size:.9rem;
+  box-shadow:0 12px 30px rgba(19,74,71,.35);z-index:120;transition:opacity .3s,transform .3s;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ===== Footer ===== */
+footer.site{background:#0f3a38;color:rgba(255,255,255,.78);padding:clamp(2.6rem,5vw,3.6rem) 0 1.6rem;margin-top:clamp(2.5rem,5vw,4rem)}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.foot-brand .logo{color:#fff;margin-bottom:.9rem}
+.foot-brand p{font-size:.9rem;max-width:26em;margin-bottom:1rem}
+.foot-col h4{color:#fff;font-size:.95rem;margin-bottom:1rem;font-weight:700}
+.foot-col li{margin-bottom:.55rem;font-size:.88rem}
+.foot-col a:hover{color:var(--accent-soft)}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2.2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:rgba(255,255,255,.6);
+}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--main);color:#fff;display:grid;place-items:center;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transform:translateY(10px);transition:var(--t);z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.to-top:hover{background:var(--main-dark)}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .value-grid,.steps{grid-template-columns:repeat(2,1fr)}
+  .p-grid{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:2.4rem}
+  .hero-visual{max-width:520px;margin-inline:auto}
+  .story-grid,.journal-grid{grid-template-columns:1fr;gap:2rem}
+  .cta-inner{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-inner{height:64px}
+  .burger{display:flex}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 12px 30px rgba(19,74,71,.10);
+    max-height:0;overflow:hidden;transition:max-height .35s ease;
+  }
+  nav.main.open{max-height:420px}
+  nav.main ul{flex-direction:column;gap:0;padding:.6rem 5vw 1rem}
+  nav.main li{width:100%;border-bottom:1px solid var(--line)}
+  nav.main li:last-child{border-bottom:none}
+  nav.main a{display:block;padding:.95rem 0;font-size:1rem}
+  .nav-actions .btn-primary{display:none}
+  .hero{padding-top:2.2rem}
+  .hero-stats{gap:1.4rem}
+  .value-grid,.steps,.p-grid,.journal-grid{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%;flex:1}
+  .j-item{flex-direction:row}
+  .foot-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-tag{left:0;bottom:-.5rem}
+  .story-media .frame{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-inner">
+    <a href="#top" class="logo" aria-label="花蝶品牌首页">
+      <span class="logo-mark">蝶</span>花蝶
+    </a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#collection">花蝶系列</a></li>
+        <li><a href="#craft">手作工艺</a></li>
+        <li><a href="#journal">花蝶手记</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">预约体验</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a href="#collection" class="btn btn-primary">立即选购</a>
+      <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><i></i>花蝶 · 东方轻奢配饰</span>
+        <h1>以一枚<em>花蝶</em>，留住春天落在衣襟上的那一刻</h1>
+        <p class="lead">花蝶品牌深耕东方花蝶意象十年，从金银绣线到釉彩珐琅，把花开与蝶舞的瞬间凝成可以佩戴的日常。每一件花蝶配饰都经手工打磨、逐枚检验，愿你在忙碌的生活里，仍有一处轻盈的注视。</p>
+        <div class="hero-cta">
+          <a href="#collection" class="btn btn-primary">浏览花蝶系列</a>
+          <a href="#craft" class="btn btn-ghost">观看手作工艺</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>10 年</b><span>花蝶工艺沉淀</span></div>
+          <div class="stat"><b>28 道</b><span>纯手工工序</span></div>
+          <div class="stat"><b>120+</b><span>花蝶原创花型</span></div>
+          <div class="stat"><b>98.6%</b><span>花蝶客户回购推荐</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=900&q=80" alt="花蝶品牌手工制作的蝶形耳饰与花形项链展示" loading="eager">
+        <div class="hero-tag">
+          <div class="dot">蝶</div>
+          <div>
+            <b>花蝶 · 晨露系列</b>
+            <small>2026 冬季限量上市</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌价值 -->
+  <section id="value">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">WHY HUADIE</span>
+        <h2>为什么选择花蝶</h2>
+        <p>花蝶相信，配饰不是装饰的加法，而是心境的减法。我们用四件小事，让花蝶成为值得长久陪伴的选择。</p>
+      </div>
+      <div class="value-grid">
+        <article class="value-card">
+          <div class="value-ico">✿</div>
+          <h3>原创花型</h3>
+          <p>花蝶每一季的花型都由内部设计小组手绘完成，从玉兰、海棠到丁香、山茶，拒绝流水线复刻，让花蝶的轮廓始终新鲜。</p>
+        </article>
+        <article class="value-card">
+          <div class="value-ico">✦</div>
+          <h3>手作质感</h3>
+          <p>花蝶坚持手工掐丝、填釉与抛光，蝶翼的弧度、花瓣的层叠都保留手作的微差，这正是机器无法复制的温度。</p>
+        </article>
+        <article class="value-card">
+          <div class="value-ico">♡</div>
+          <h3>亲肤佩戴</h3>
+          <p>花蝶全线选用低敏合金与环保镀层，耳针通过皮肤接触测试，长时间佩戴依旧轻盈，敏感肌也能安心选择花蝶。</p>
+        </article>
+        <article class="value-card">
+          <div class="value-ico">✧</div>
+          <h3>专属礼盒</h3>
+          <p>每件花蝶配饰随附定制礼盒、绒布袋与保养卡，可加选烫金手写卡，让花蝶成为一份有分量的心意。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 产品系列 -->
+  <section id="collection" class="products">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">COLLECTIONS</span>
+        <h2>花蝶系列 · 按场合挑选你的那一枚</h2>
+        <p>根据材质、花型与佩戴场景筛选，找到与今日衣橱最合拍的花蝶。点击筛选或搜索关键词，页面会即时呈现对应结果。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="花蝶系列筛选">
+        <button class="chip active" data-filter="all">全部花蝶</button>
+        <button class="chip" data-filter="necklace">花蝶项链</button>
+        <button class="chip" data-filter="earring">花蝶耳饰</button>
+        <button class="chip" data-filter="bracelet">花蝶手链</button>
+        <button class="chip" data-filter="ring">花蝶戒指</button>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索花蝶款式，如 晨露、蝶翼" aria-label="搜索花蝶款式">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="p-grid" id="productGrid">
+        <article class="p-card" data-cat="necklace" data-key="晨露 花蝶 项链 蝴蝶">
+          <div class="p-media">
+            <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=800&q=80" alt="花蝶晨露系列蝶形吊坠项链，银白底色配浅蓝釉彩" loading="lazy">
+            <span class="p-badge">花蝶项链</span>
+          </div>
+          <div class="p-body">
+            <h3>花蝶 · 晨露蝶翼项链</h3>
+            <p>蝶翼半展，釉彩由浅至深，锁骨处一抹清透，适合通勤衬衫与连衣裙。</p>
+            <div class="p-meta">
+              <span class="price">¥ 1,280</span>
+              <div class="p-actions">
+                <button class="icon-btn like-btn" aria-label="给晨露蝶翼项链点赞">♥ <span class="count">128</span></button>
+                <button class="icon-btn save-btn" aria-label="收藏晨露蝶翼项链">☆</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="p-card" data-cat="earring" data-key="花蝶 耳饰 玉兰 珍珠">
+          <div class="p-media">
+            <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=800&q=80" alt="花蝶玉兰系列花形耳饰，白色花瓣搭配珍珠流苏" loading="lazy">
+            <span class="p-badge">花蝶耳饰</span>
+          </div>
+          <div class="p-body">
+            <h3>花蝶 · 玉兰垂露耳饰</h3>
+            <p>层叠玉兰花瓣下坠一枚淡水珠，行走间微微摇曳，是花蝶最受欢迎的花型之一。</p>
+            <div class="p-meta">
+              <span class="price">¥ 860</span>
+              <div class="p-actions">
+                <button class="icon-btn like-btn" aria-label="给玉兰垂露耳饰点赞">♥ <span class="count">204</span></button>
+                <button class="icon-btn save-btn" aria-label="收藏玉兰垂露耳饰">☆</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="p-card" data-cat="bracelet" data-key="花蝶 手链 海棠 珐琅">
+          <div class="p-media">
+            <img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=800&q=80" alt="花蝶海棠系列手链，金色细链配海棠花形珐琅坠饰" loading="lazy">
+            <span class="p-badge">花蝶手链</span>
+          </div>
+          <div class="p-body">
+            <h3>花蝶 · 海棠照影手链</h3>
+            <p>细链轻绕腕间，海棠花形珐琅坠随手腕转动而亮起，适合四季叠戴。</p>
+            <div class="p-meta">
+              <span class="price">¥ 1,080</span>
+              <div class="p-actions">
+                <button class="icon-btn like-btn" aria-label="给海棠照影手链点赞">♥ <span class="count">96</span></button>
+                <button class="icon-btn save-btn" aria-label="收藏海棠照影手链">☆</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="p-card" data-cat="ring" data-key="花蝶 戒指 山茶 开口">
+          <div class="p-media">
+            <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=800&q=80" alt="花蝶山茶系列花形开口戒指，玫瑰金质地配红色釉面" loading="lazy">
+            <span class="p-badge">花蝶戒指</span>
+          </div>
+          <div class="p-body">
+            <h3>花蝶 · 山茶重瓣戒指</h3>
+            <p>可调节开口设计，重瓣山茶贴合指节，是花蝶戒指线中最具辨识度的一款。</p>
+            <div class="p-meta">
+              <span class="price">¥ 720</span>
+              <div class="p-actions">
+                <button class="icon-btn like-btn" aria-label="给山茶重瓣戒指点赞">♥ <span class="count">153</span></button>
+                <button class="icon-btn save-btn" aria-label="收藏山茶重瓣戒指">☆</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="p-card" data-cat="necklace" data-key="花蝶 项链 丁香 编织">
+          <div class="p-media">
+            <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=800&q=80" alt="花蝶丁香系列编织链项链，淡紫色花串造型" loading="lazy">
+            <span class="p-badge">花蝶项链</span>
+          </div>
+          <div class="p-body">
+            <h3>花蝶 · 丁香微风项链</h3>
+            <p>以编织链模拟枝条，丁香小簇沿链排布，淡紫与香槟金相衬，温柔而克制。</p>
+            <div class="p-meta">
+              <span class="price">¥ 1,180</span>
+              <div class="p-actions">
+                <button class="icon-btn like-btn" aria-label="给丁香微风项链点赞">♥ <span class="count">117</span></button>
+                <button class="icon-btn save-btn" aria-label="收藏丁香微风项链">☆</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="p-card" data-cat="earring" data-key="花蝶 耳饰 蝶翼 流苏">
+          <div class="p-media">
+            <img src="https://images.unsplash.com/photo-1629224316810-9d8805b95e76?auto=format&fit=crop&w=800&q=80" alt="花蝶蝶翼流苏耳饰，银色蝶翼配细链流苏" loading="lazy">
+            <span class="p-badge">花蝶耳饰</span>
+          </div>
+          <div class="p-body">
+            <h3>花蝶 · 蝶翼追光耳饰</h3>
+            <p>立体蝶翼上覆镜面釉，流苏随手势摆动，为晚宴与礼服造型添一分灵动。</p>
+            <div class="p-meta">
+              <span class="price">¥ 980</span>
+              <div class="p-actions">
+                <button class="icon-btn like-btn" aria-label="给蝶翼追光耳饰点赞">♥ <span class="count">241</span></button>
+                <button class="icon-btn save-btn" aria-label="收藏蝶翼追光耳饰">☆</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint">没有找到匹配的花蝶款式，试试更换关键词或查看全部花蝶系列。</p>
+    </div>
+  </section>
+
+  <!-- 品牌故事 -->
+  <section id="story">
+    <div class="wrap story-grid">
+      <div class="story-media">
+        <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=900&q=80" alt="花蝶工坊工作台上的手工工具与未完成的花蝶半成品" loading="lazy">
+        <div class="frame">
+          <img src="https://images.unsplash.com/photo-1509941943102-10c232535736?auto=format&fit=crop&w=600&q=80" alt="花蝶设计师描绘蝶翼线稿的手部特写" loading="lazy">
+        </div>
+      </div>
+      <div class="story-text">
+        <span class="kicker">OUR STORY</span>
+        <h2>花蝶的故事，从一张被风翻动的画纸开始</h2>
+        <p>2016 年春天，花蝶的第一位设计师在窗边描画一只停驻的蝴蝶。风把画纸翻起来，蝶翼的线条恰好落在旁边一页玉兰写生上，那一刻的重叠成为花蝶品牌最初的灵感——花与蝶从来不是两种物象，而是同一段时间的两面。</p>
+        <p>此后十年，花蝶把这份重叠做成了品牌语言：花蝶的每一枚作品，都要求花形与蝶翼存在一次视觉上的相遇。它可能藏在耳饰的弧线里，也可能隐于戒指的侧影中，只有转过角度才会被看见。</p>
+        <p>我们不做追逐潮流的快消配饰。花蝶希望一件配饰可以被戴上五年、十年，磨损处越有光泽，像旧书页边角的手感。这也是花蝶坚持可维修、可换配、可补件的底气。</p>
+        <ul class="story-list">
+          <li><i>1</i><span><b>花蝶设计档案</b>：累计保留 120 余份原创花型手稿，每季公开其中一部分。</span></li>
+          <li><i>2</i><span><b>花蝶修复服务</b>：购买花蝶配饰享终身清洁与配件更换，只需寄回工坊。</span></li>
+          <li><i>3</i><span><b>花蝶材检记录</b>：每批原料附检测编号，可官网查询批次与检测结果。</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 手作工艺 -->
+  <section id="craft" class="craft">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">CRAFTMANSHIP</span>
+        <h2>花蝶的四道手作关口</h2>
+        <p>从一根线到一枚花蝶，中间隔着 28 道工序与 4 次质检。我们把最关键的四个环节公开，让你知道花蝶为什么值这个价格。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>起稿与定形</h3>
+          <p>设计师先以铅笔确立花蝶轮廓，再翻模成金属骨架。此阶段决定蝶翼是否轻、花瓣是否立，花蝶的线条感大半出自这里。</p>
+        </article>
+        <article class="step">
+          <h3>掐丝与填釉</h3>
+          <p>金丝沿稿线弯折出花瓣与蝶脉，填入釉彩后需静置、烧制、再补釉。花蝶的蓝绿渐变，通常在三次填釉后才到达理想层次。</p>
+        </article>
+        <article class="step">
+          <h3>打磨与抛光</h3>
+          <p>手工砂纸逐级处理边缘，确保花蝶耳饰、项链贴身一面不留毛刺。抛光采用低温工艺，保护釉面光泽与镶石牢固度。</p>
+        </article>
+        <article class="step">
+          <h3>检验与包装</h3>
+          <p>每枚花蝶作品需经过外观、牢固、佩戴三项检验，附独立编号卡后入盒。检验不通过的部件会返工而非降级销售。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 手记 -->
+  <section id="journal">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">HUADIE JOURNAL</span>
+        <h2>花蝶手记 · 关于花蝶的搭配与养护</h2>
+        <p>我们邀请花蝶的造型师与工艺师，把日常被问到最多的搭配和养护问题写成长文，帮助你更好地与花蝶相处。</p>
+      </div>
+      <div class="journal-grid">
+        <article class="j-main">
+          <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=1000&q=80" alt="模特佩戴花蝶蝶形项链与花形耳饰的日常搭配示范" loading="lazy">
+          <div class="j-body">
+            <div class="j-meta">搭配笔记 · 2026 年 11 月 18 日</div>
+            <h3>一枚花蝶，如何贯穿三种日常场合</h3>
+            <p>花蝶配饰最好的地方在于不喧哗。工作日把蝶翼项链配在白衬衫领口，釉彩只在转身时闪一下；周末换成花形开口戒与素色针织，花蝶的轮廓就成了整套穿搭的记忆点；到了晚间，蝶翼流苏耳饰与深色礼服相遇，流苏随步伐摇动，光落下来时像有真蝶停留。花蝶的造型师建议：同一场合只让一件花蝶担任主角，其余留白，整体会更干净。若想叠戴，可让花蝶项链与短款花饰手链形成纵向呼应，但避免三件以上同色系密集出现。</p>
+            <button class="btn btn-ghost copy-link" data-link="#journal">复制本条链接</button>
+          </div>
+        </article>
+        <div class="j-side">
+          <article class="j-item">
+            <img src="https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=400&q=80" alt="花蝶配饰保养用的绒布袋与清洁布" loading="lazy">
+            <div>
+              <h3>花蝶养护的五个小动作</h3>
+              <small>摘下后先擦后收，避免香水与花蝶釉面接触，是延长光泽的两个关键。</small>
+            </div>
+          </article>
+          <article class="j-item">
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=400&q=80" alt="花蝶礼盒内衬与手写卡片的开盒场景" loading="lazy">
+            <div>
+              <h3>如何挑选适合送礼的花蝶</h3>
+              <small>按对方的日常穿着浓度选花型，比按价格区间选更不容易出错。</small>
+            </div>
+          </article>
+          <article class="j-item">
+            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=400&q=80" alt="花蝶配饰与不同色系服装的色彩搭配示意" loading="lazy">
+            <div>
+              <h3>花蝶的釉色，为什么偏爱低饱和</h3>
+              <small>低饱和釉面更耐看，也更容易与东方式留白的衣着相处。</small>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于花蝶的常见问题</h2>
+        <p>点击问题展开答案。若仍有疑问，欢迎在下方预约通道留下联系方式，花蝶顾问会在一个工作日内回复。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">花蝶配饰是纯手工制作吗？<span>+</span></button>
+          <div class="faq-a"><p>花蝶的核心工序，包括掐丝、填釉、打磨与成品检验，均由工坊师傅手工完成；仅金属骨架的初段成型使用设备辅助，以保证每一枚花蝶的基本尺寸一致。因此同一款花蝶的釉色深浅会有细微差别，这属于手作特征，并非质量问题。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">花蝶配饰会不会引起敏感？<span>+</span></button>
+          <div class="faq-a"><p>花蝶全线使用低敏合金基材与环保镀层，耳针部分经过皮肤接触测试。若你属于高度敏感体质，建议优先选择花蝶的耳夹款或项链、手链类，并在佩戴前用清洁布擦拭接触面。含镍或含铅超标的情况在花蝶批次检测中均不允许出现。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">购买花蝶后可以维修或换配吗？<span>+</span></button>
+          <div class="faq-a"><p>可以。花蝶提供终身清洁与配件更换服务，只要出示购买凭证或作品编号即可。常见的耳针弯曲、链条断接、釉面小修补都可处理；若为人为断裂且无法修复，工坊会提供同款补制的方案与报价，维修周期一般为 7 至 12 个工作日。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">花蝶礼盒可以定制内容吗？<span>+</span></button>
+          <div class="faq-a"><p>花蝶标准礼盒含配饰盒、绒布袋、保养卡与说明卡。你可以加选烫金手写卡片（限 40 字以内），也可指定缎带颜色。若为婚礼或企业场景，花蝶支持批量定制包装与卡片文案，需提前 15 个工作日联系顾问确认排期。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">花蝶新品多久更新一次？<span>+</span></button>
+          <div class="faq-a"><p>花蝶每年推出四个花型系列，分别对应春、夏、秋、冬的节令意象，另有一次限量联名花蝶作品。花蝶新品通常先在工坊小批量试制，再根据佩戴反馈调整细节后正式上架，因此每个花蝶系列的正式版往往比预告更精致。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta-band">
+        <div class="cta-inner">
+          <div>
+            <h2>预约花蝶体验，领取一枚属于你的花蝶</h2>
+            <p>留下邮箱，我们会把花蝶最新花型图鉴与门店预约入口送到你手中。你也可以前往花蝶线下体验空间，现场试戴并观看掐丝填釉的全过程。</p>
+            <form class="cta-form" id="ctaForm">
+              <input type="email" id="ctaEmail" placeholder="请输入你的邮箱地址" aria-label="邮箱地址" required>
+              <button type="submit" class="btn btn-accent">预约花蝶体验</button>
+            </form>
+          </div>
+          <ul class="cta-side">
+            <li><span>线下体验空间</span><b>上海 · 成都 · 杭州</b></li>
+            <li><span>花蝶顾问在线时间</span><b>周一至周日 10:00-20:00</b></li>
+            <li><span>花蝶定制起订周期</span><b>15 个工作日</b></li>
+            <li><span>花蝶售后热线</span><b>400-802-0628</b></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo"><span class="logo-mark">蝶</span>花蝶</div>
+        <p>花蝶，专注东方花蝶意象的轻奢配饰品牌。我们把花开与蝶舞的瞬间，做成可以长久佩戴的日常。</p>
+      </div>
+      <div class="foot-col">
+        <h4>花蝶系列</h4>
+        <ul>
+          <li><a href="#collection">花蝶项链</a></li>
+          <li><a href="#collection">花蝶耳饰</a></li>
+          <li><a href="#collection">花蝶手链</a></li>
+          <li><a href="#collection">花蝶戒指</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>关于花蝶</h4>
+        <ul>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#craft">手作工艺</a></li>
+          <li><a href="#journal">花蝶手记</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>联系花蝶</h4>
+        <ul>
+          <li>400-802-0628</li>
+          <li>service@huadie.com</li>
+          <li>上海 · 成都 · 杭州</li>
+          <li><a href="#contact">预约体验空间</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 花蝶 HUADIE. 保留所有权利。</span>
+      <span>花蝶 · 东方轻奢配饰 · 手工制作 28 道工序</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"花蝶",
+  "alternateName":"HUADIE",
+  "url":"https://www.huadie.com",
+  "description":"花蝶是专注东方花蝶意象的轻奢配饰品牌，提供花蝶项链、花蝶耳饰、花蝶手链与花蝶礼盒。",
+  "slogan":"以一枚花蝶，留住春天落在衣襟上的那一刻",
+  "foundingDate":"2016",
+  "areaServed":"CN",
+  "offers":{
+    "@type":"AggregateOffer",
+    "priceCurrency":"CNY",
+    "lowPrice":"720",
+    "highPrice":"1280",
+    "offerCount":"120"
+  },
+  "website":{
+    "@type":"WebSite",
+    "name":"花蝶品牌官网",
+    "url":"https://www.huadie.com",
+    "inLanguage":"zh-CN"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger'),
+      nav=document.getElementById('mainNav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.classList.toggle('open',open);
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      nav.classList.remove('open');burger.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast'),tTimer;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(tTimer);tTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 产品筛选 + 搜索 */
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#productGrid .p-card')),
+      chips=document.querySelectorAll('.chip'),
+      input=document.getElementById('searchInput'),
+      empty=document.getElementById('emptyHint'),
+      currentFilter='all';
+
+  function apply(){
+    var q=input.value.trim().toLowerCase(),shown=0;
+    cards.forEach(function(c){
+      var okCat=currentFilter==='all'||c.dataset.cat===currentFilter;
+      var okKey=!q||c.dataset.key.toLowerCase().indexOf(q)>-1||c.querySelector('h3').textContent.toLowerCase().indexOf(q)>-1;
+      var show=okCat&&okKey;
+      c.style.display=show?'':'none';
+      if(show)shown++;
+    });
+    empty.classList.toggle('show',shown===0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentFilter=chip.dataset.filter;
+      apply();
+    });
+  });
+  input.addEventListener('input',apply);
+  document.getElementById('searchBtn').addEventListener('click',function(){
+    apply();
+    showToast(input.value.trim()?'已按“'+input.value.trim()+'”筛选花蝶款式':'已显示全部花蝶款式');
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('.count'),n=parseInt(span.textContent,10);
+      if(btn.classList.toggle('liked')){span.textContent=n+1;showToast('已喜欢这款花蝶');}
+      else{span.textContent=n;showToast('已取消喜欢');}
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      if(btn.classList.toggle('saved')){
+        btn.textContent='★';showToast('已加入花蝶收藏');
+      }else{
+        btn.textContent='☆';showToast('已移出花蝶收藏');
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q'),a=item.querySelector('.faq-a');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      a.style.maxHeight=open?a.scrollHeight+'px':'0px';
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-link').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var url=location.origin+location.pathname+btn.dataset.link;
+      var done=function(){showToast('花蝶手记链接已复制');};
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done,function(){fallback(url,done);});
+      }else{fallback(url,done);}
+    });
+  });
+  function fallback(text,cb){
+    var ta=document.createElement('textarea');
+    ta.value=text;ta.style.position='fixed';ta.style.opacity='0';
+    document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');}catch(e){}
+    document.body.removeChild(ta);cb();
+  }
+
+  /* 预约表单 */
+  document.getElementById('ctaForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=document.getElementById('ctaEmail').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      showToast('请填写有效的邮箱地址');return;
+    }
+    showToast('预约成功，花蝶图鉴已发送至 '+email);
+    this.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>520);
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+</html>
